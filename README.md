@@ -1,2 +1,1 @@
-# AViC-PhyGen-v1
-The API of the complete pipeline. This version is for Orthoavulavirus 1.
+This code is released for research purposes. For commercial use, please contact the author, Ansar Yousif, email: "ansar.3a.yousif@gmail.com".
