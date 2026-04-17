@@ -1,9 +1,3 @@
-#nexus
-
-begin sets;
-	charset part1 = 1-999\3 2-999\3;
-	charset part2 = 3-999\3;
-	charset part3 = 1000-1998;
-
-	charpartition mine = HKY:part1, GTR+G:part2, GTR+G: part3;
-end;
+version https://git-lfs.github.com/spec/v1
+oid sha256:34c34229ca3abb6993d486bbf00c2488391d65415863aab4302cb981113c2b10
+size 183
