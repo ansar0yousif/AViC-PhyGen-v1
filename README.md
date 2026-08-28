@@ -9,8 +9,7 @@ AViC-PhyGen-v1 is an automated end-to-end pipeline designed for rapid viral clas
 
 If you use this software or the methodology described herein for your research, please cite our paper:
 
-    Ansar Yousif, et al. "Automated Virus Classification and Phylogenetic Tree Generation" (2026).
-    (Will be edited soon to have the correct citation)
+    Yousif, A., Abdrabo, S., Elsayed, R. et al. Automated virus classification and phylogenetic tree generation. Neural Comput & Applic 38, 702 (2026). https://doi.org/10.1007/s00521-026-12362-y
 
 ## Commercial Use
 
@@ -32,11 +31,6 @@ To ensure the system functions correctly, you must download all files in this re
 
     git clone https://github.com/ansar0yousif/AViC-PhyGen-v1.git
     cd AViC-PhyGen-v1
-
-    Install dependencies (Requires Python 3.11):
-    Bash
-
-    pip install -r requirements.txt
 
 ## Server Deployment
 
