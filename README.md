@@ -6,10 +6,13 @@ AViC-PhyGen-v1 is an automated end-to-end pipeline designed for rapid viral clas
 
 # 📜 Citation & Licensing
 ## Research Use
-
+    
 If you use this software or the methodology described herein for your research, please cite our paper:
 
     Yousif, A., Abdrabo, S., Elsayed, R. et al. Automated virus classification and phylogenetic tree generation. Neural Comput & Applic 38, 702 (2026). https://doi.org/10.1007/s00521-026-12362-y
+
+Paper link:
+    https://rdcu.be/fB9Yu
 
 ## Commercial Use
 
